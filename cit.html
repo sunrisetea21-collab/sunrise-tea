@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunrise Tea</title>
+<meta name="claude:search" content="A one-page website for Sunrise Tea, an Indian tea blend. It covers the product, brewing steps, nutrition per 100g, storage and contact details, in light leaf-green colors with a drawing of tea leaves.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Mulish:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f5faf2;--card:#fff;--ink:#0f1f14;--soft:#2f4436;--tea:#1b4a2b;--sun:#cfe8b4;--line:#dcebd3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--bg);color:var(--ink);font:600 17px/1.65 Mulish,system-ui,sans-serif;overflow-wrap:anywhere}
+h1,h2,h3,.brand{font-family:"Playfair Display",Georgia,serif;line-height:1.15}
+h2{font-size:clamp(1.6rem,5vw,2.2rem);color:var(--tea);margin-bottom:18px}
+section{max-width:900px;margin:auto;padding:52px 20px}
+a{color:var(--tea)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:12px 20px}
+.brand{font-weight:700;font-size:1.2rem;color:var(--tea)}
+nav div{display:flex;gap:16px}nav div a{text-decoration:none;font-weight:600;font-size:.92rem;color:var(--ink)}
+.hero{max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;align-items:center;padding:44px 20px 8px}
+.hero h1{font-size:clamp(3.4rem,15vw,6rem);color:var(--tea);line-height:1}
+.hero p{font-size:1.2rem;font-weight:700;margin:16px 0 24px}
+.btn{display:inline-block;background:var(--tea);color:#fff;text-decoration:none;font-weight:700;padding:13px 28px;border-radius:8px}
+.hero svg{display:block;width:100%;max-width:360px;margin:auto}
+</style>
+<nav><span class="brand">Sunrise Tea</span><div><a href="#brew">Brew</a><a href="#nutrition">Nutrition</a><a href="#feedback">Feedback</a><a href="#contact">Contact</a></div></nav>
+<header class="hero">
+<div>
+<h1>Sunrise<br>Tea</h1>
+<p>Rich aroma. Strong taste. Every cup.</p>
+<a class="btn" href="#brew">Brew a cup</a>
+</div>
+<svg viewBox="0 0 300 300" role="img" aria-label="Fresh tea leaves">
+<circle cx="150" cy="150" r="140" fill="#fff6c9"/>
+<path d="M150 270C148 220 150 180 155 120" fill="none" stroke="#3f7d4f" stroke-width="7" stroke-linecap="round"/>
+<path d="M153 190C90 200 50 165 40 105c60-5 105 25 113 85z" fill="#6fae63"/>
+<path d="M153 165C160 105 200 75 262 75c-5 62-45 95-109 90z" fill="#8cc474"/>
+<path d="M155 125c-28-32-28-68 0-100 28 32 28 68 0 100z" fill="#b5d98a"/>
+<path d="M153 190 75 130M153 165l75-62M155 125V55" stroke="#f5faf2" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
+</header>
+<section style="text-align:center">
+<h2>Hello, and welcome</h2>
+<p>Thank you for choosing Sunrise Tea. We bring you a carefully selected blend of Indian tea, made for a fresh, rich and flavourful cup.</p>
+</section>
+<style>
+ol{list-style:none;counter-reset:s;border-left:3px solid var(--sun);margin-left:18px}
+ol li{counter-increment:s;position:relative;padding:8px 0 16px 34px}
+ol li::before{content:counter(s);position:absolute;left:-20px;top:4px;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--sun);color:#24382a;font-weight:700}
+.note{margin-top:20px;border-left:4px solid var(--sun);padding-left:14px;color:var(--soft)}
+</style>
+<section id="brew">
+<h2>How to brew</h2>
+<ol>
+<li>Boil 1 cup of water.</li>
+<li>Add 1 tsp of tea powder.</li>
+<li>Simmer for 2 minutes.</li>
+<li>Add milk and sugar to taste.</li>
+<li>Strain and serve.</li>
+</ol>
+<p class="note"><strong>Storage:</strong> Store in a cool, dry place. After opening, transfer to an airtight container and close the lid tightly after each use.</p>
+</section>
+<style>
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:16px;overflow:hidden}
+th,td{text-align:left;padding:11px 16px;border-bottom:1px solid var(--line)}
+td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+thead{background:var(--sun);color:#24382a}
+small{display:block;margin-top:10px;color:var(--soft)}
+</style>
+<section id="nutrition">
+<h2>Nutrition information</h2>
+<table>
+<thead><tr><th>Nutrient (per 100g)</th><th>Typical range</th></tr></thead>
+<tbody>
+<tr><td>Energy</td><td>360 – 387.9 kcal</td></tr>
+<tr><td>Protein</td><td>13.4 – 19.89 g</td></tr>
+<tr><td>Carbohydrates</td><td>64.96 – 77.4 g</td></tr>
+<tr><td>Total fat</td><td>2.25 – 3.5 g</td></tr>
+<tr><td>Sugars</td><td>0 g</td></tr>
+<tr><td>Sodium</td><td>~39.8 mg</td></tr>
+<tr><td>Calcium</td><td>~42.2 mg</td></tr>
+<tr><td>Iron</td><td>~6.14 mg</td></tr>
+<tr><td>Vitamin C</td><td>~1 mg</td></tr>
+</tbody>
+</table>
+<small>Naturally sugar-free tea powder. Values do not include added milk or sugar.</small>
+</section>
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.cards div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+h3{font-size:1.1rem;margin-bottom:6px}
+footer{background:#e3f1d6;color:#24382a;text-align:center;padding:26px 20px}
+</style>
+<section id="contact">
+<h2>Customer care &amp; feedback</h2>
+<div class="cards">
+<div><h3>Call / WhatsApp</h3><p>+91 9180226123</p><p><a href="tel:+919180226123">Call</a> · <a href="https://wa.me/919180226123" target="_blank" rel="noopener">WhatsApp</a></p></div>
+<div><h3>Email</h3><p><a href="mailto:sunrisetea21@gmail.com">sunrisetea21@gmail.com</a></p></div>
+<div><h3>Instagram</h3><p><a href="https://www.instagram.com/sunrisetea21" target="_blank" rel="noopener">@sunrisetea21</a></p></div>
+<div><h3>Address</h3><p>Gorav Colony, near Vidhya Barath School, Behind Road, Chikmagalur – 577101</p></div>
+</div>
+</section>
+<style>
+#feedback label{display:block;font-weight:700;margin:14px 0 6px}
+#feedback input,#feedback select,#feedback textarea{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+#feedback .btn{margin-top:18px}
+#hint{margin-top:10px;color:var(--tea);font-weight:600}
+</style>
+<section id="feedback">
+<h2>Share your feedback</h2>
+<p>How was your cup? Write to us and send it on WhatsApp.</p>
+<label for="fname">Your name (optional)</label><input id="fname" autocomplete="name">
+<label for="frate">Rating</label>
+<select id="frate"><option value="">Choose a rating</option><option>5 - Excellent</option><option>4 - Good</option><option>3 - Okay</option><option>2 - Not great</option><option>1 - Poor</option></select>
+<label for="fmsg">Your feedback</label><textarea id="fmsg" rows="4"></textarea>
+<a class="btn" id="send" href="https://wa.me/919180226123" target="_blank" rel="noopener">Send on WhatsApp</a>
+<p id="hint" role="status"></p>
+</section>
+<script>
+(function(){
+var ids=['fname','frate','fmsg'],el=function(i){return document.getElementById(i)},send=el('send'),hint=el('hint');
+function update(){
+var n=el('fname').value.trim(),r=el('frate').value,m=el('fmsg').value.trim();
+var t='Sunrise Tea feedback'+(n?'\nName: '+n:'')+(r?'\nRating: '+r:'')+'\n'+m;
+send.href='https://wa.me/919180226123?text='+encodeURIComponent(t);
+}
+ids.forEach(function(i){el(i).addEventListener('input',function(){hint.textContent='';update()})});
+send.addEventListener('click',function(e){
+if(!el('fmsg').value.trim()){e.preventDefault();hint.textContent='Please write your feedback first.';el('fmsg').focus()}
+else hint.textContent='Press send in WhatsApp to finish.';
+});
+function start(d){ids.forEach(function(i){if(d&&d[i])el(i).value=d[i]});update()}
+var h=window.claude&&window.claude.hot;
+if(h&&h.snapshot)h.snapshot(function(){var s={};ids.forEach(function(i){s[i]=el(i).value});return s});
+if(h&&h.ready)h.ready(start);else start(h&&h.data);
+})();
+</script>
+<footer><div class="brand" style="color:#2f6b43">Sunrise Tea</div>Rich aroma. Strong taste. Every cup.</footer>
+</body>
+</html>
